@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DistriMERC PRO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🛒 DistriMERC</h1>
+<button onclick="openCart()">Carrito (<span id="cartCount">0</span>)</button>
+</header>
+
+<div id="products"></div>
+
+<!-- CARRITO -->
+<div id="cartPanel" style="display:none">
+<h2>Carrito</h2>
+<div id="cartItems"></div>
+<button onclick="checkoutWhatsApp()">Finalizar compra</button>
+</div>
+
+<!-- CHECKOUT -->
+<div id="checkoutModal" style="display:none">
+<h3>Datos de facturación</h3>
+<input id="nombre" placeholder="Nombre"><br>
+<input id="apellido" placeholder="Apellido"><br>
+<input id="ruc" placeholder="RUC"><br>
+<input id="direccion" placeholder="Dirección"><br>
+<input id="telefono" placeholder="Teléfono"><br>
+<button onclick="confirmarCompra()">Confirmar</button>
+</div>
+
+<script src="app.js"></script>
+<script type="module" src="firebase.js"></script>
+
+</body>
+</html>
